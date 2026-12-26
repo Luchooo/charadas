@@ -1,0 +1,14 @@
+{
+  "name": "charadas",
+  "private": true,
+  "scripts": {
+    "build": "npm run css && node src/build.mjs",
+    "css": "tailwindcss -i src/input.css -o css/styles.css --minify",
+    "css:watch": "tailwindcss -i src/input.css -o css/styles.css --watch"
+  },
+  "devDependencies": {
+    "@fontsource-variable/bricolage-grotesque": "^6.0.0",
+    "@tailwindcss/cli": "^4.3.5",
+    "tailwindcss": "^4.3.5"
+  }
+}
